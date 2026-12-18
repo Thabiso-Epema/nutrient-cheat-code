@@ -1,6 +1,6 @@
 # Nutrient Cheat Code
 
-**[→ Open the tool](https://carefulcamel61097.github.io/nutrient-cheat-code/)**
+**[→ Open the tool](https://thabiso-epema.github.io/nutrient-cheat-code/)**
 
 Find a tiny set of nutrient-dense foods that covers most of your daily nutrient targets in one small meal — so the rest of the day is yours.
 

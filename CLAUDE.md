@@ -160,7 +160,7 @@ Mental model: car dashboard, mixing console, htop. Not a recipe app.
 - **Walnut moved to baseline picker** — chia covers omega-3 ALA more efficiently. Walnut still available via picker for users who want it.
 - **Cultural-coverage additions in baseline picker**: black beans (Latin America/Caribbean), peanuts (Africa/SE Asia/global), coconut milk (SE Asia/South India).
 - **Tooltip rows are clickable** — hovering a nutrient name shows top 5 foods + clicking one auto-adds (baseline) and selects (cluster or baseline) that food. A 250ms grace period on hide lets the cursor traverse from the label into the tooltip without dismissal. "Selected" rows show greyed/non-interactive.
-- **Repo deployed** at <https://github.com/carefulCamel61097/nutrient-cheat-code>, hosted at <https://carefulcamel61097.github.io/nutrient-cheat-code/>.
+- **Repo deployed** at <https://github.com/Thabiso-Epema/nutrient-cheat-code>, hosted at <https://thabiso-epema.github.io/nutrient-cheat-code/>.
 
 ## Working notes for Claude
 
